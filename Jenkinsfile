@@ -2,14 +2,14 @@ pipeline {
     agent any
     
    stages {
-	stage('Master branch') {
+	stage('sprint1 branch') {
             steps {
-               sh 'echo "This is master branch"'
+               sh 'echo "This is sprint1 branch"'
 	    }
         }
 	stage('Test') {
             steps {
-	       sh 'echo "sprint1 application ... "'
+	       sh 'echo "test application ... "'
 	    }
         }
 
@@ -19,4 +19,4 @@ pipeline {
 	    }
 	}
     }
-}
+    }
